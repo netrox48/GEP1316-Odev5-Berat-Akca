@@ -2,9 +2,9 @@
 
 **Öğrenci:** Berat Akça  
 **Bölüm:** Dijital Oyun Tasarımı — Bahçeşehir Üniversitesi  
-**Ödev Sayfası (GitHub Pages):** https://netrox48.github.io/GEP1316-Odev5/
+**Ödev Sayfası (GitHub Pages):** https://netrox48.github.io/GEP1316-Odev5-Berat-Akca/
 **Ana Portfolyo:** https://netrox48.github.io/Berat-Portfolyo/  
-**GitHub Deposu:** https://github.com/netrox48/GEP1316-Odev5  
+**GitHub Deposu:** https://github.com/netrox48/GEP1316-Odev5-Berat-Akca  
 
 ## Ödev 5 Kapsamında Yapılan Güncellemeler
 Bu sürüm, mevcut `BeratAkça.dev` portfolyo kimliğini koruyarak GEP1316 Kodlama Okuryazarlığı Ödev 5 rubriğindeki tüm yapısal ve erişilebilirlik ölçütlerini tek sayfada (`index.html` + `style.css`) bir araya getirir:
