@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Berat Akça Dijital Oyun Tasarımı BA amblemi ve geliştirici avatarı">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="34" fill="url(#cardGrad)"/>
+  <rect x="12" y="12" width="216" height="216" rx="26" fill="none" stroke="url(#ringGrad)" stroke-width="2.5" opacity="0.75"/>
+  <path d="M58 76 H92 C104 76 111 82 111 91 C111 98 106 103 99 105 C108 107 114 113 114 122 C114 133 105 140 91 140 H58 Z M73 89 V101 H89 C94 101 97 98 97 95 C97 91 94 89 89 89 Z M73 112 V127 H90 C96 127 99 124 99 120 C99 115 96 112 90 112 Z" fill="#F8FAFC"/>
+  <path d="M148 76 H163 L186 140 H170 L165 126 H145 L140 140 H125 Z M155 94 L149 114 H161 Z" fill="#38BDF8"/>
+  <rect x="52" y="164" width="136" height="32" rx="16" fill="#0B1120" stroke="#38BDF8" stroke-width="2"/>
+  <polyline points="82,174 72,180 82,186" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="123" y1="172" x2="117" y2="188" stroke="#818CF8" stroke-width="2.5" stroke-linecap="round"/>
+  <polyline points="158,174 168,180 158,186" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

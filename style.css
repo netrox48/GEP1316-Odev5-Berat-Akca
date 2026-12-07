@@ -1,0 +1,487 @@
+/* =========================================================
+   GEP1316 Kodlama Okuryazarlığı - Ödev 5 (Güncellenmiş Sürüm)
+   Öğrenci: Berat Akça | Portfolyo: BeratAkça.dev
+   Açıklama: Kişisel portfolyo ve dijital kartvizit için
+             duyarlı (responsive) ve WCAG uyumlu stil dosyası.
+   ========================================================= */
+
+:root {
+  --bg-main: #0B1120;
+  --bg-surface: #162033;
+  --bg-alt: #0F172A;
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --accent-light: #38BDF8;
+  --btn-primary-bg: #0369A1;
+  --btn-primary-hover: #0284C7;
+  --border-color: #293548;
+  --focus-ring: #FACC15;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+}
+
+/* Klavye erişilebilirliği için ana içeriğe atlama bağlantısı */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  background-color: var(--focus-ring);
+  color: #0B1120;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* Tüm etkileşimli öğeler için belirgin klavye odak çerçevesi */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Üst Menü / Navigasyon (Flexbox) */
+.site-header {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-color);
+  padding: 16px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.brand span {
+  color: var(--accent-light);
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.nav-list a {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.nav-list a:hover {
+  background-color: rgba(56, 189, 248, 0.15);
+  color: var(--accent-light);
+}
+
+/* Kahraman / Dijital Kartvizit Bölümü (Flexbox) */
+.hero-section {
+  padding: 56px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.hero-layout {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.profile-avatar {
+  display: block;
+  width: 190px;
+  height: 190px;
+  border-radius: 30px;
+  border: 3px solid var(--accent-light);
+}
+
+.eyebrow {
+  margin: 0 0 8px 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-light);
+  letter-spacing: 0.03em;
+}
+
+h1 {
+  margin: 0 0 6px 0;
+  font-size: 2.35rem;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  margin: 0 0 16px 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.bio-text {
+  margin: 0 0 24px 0;
+  color: var(--text-secondary);
+  max-width: 660px;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Buton Stilleri */
+.btn {
+  display: inline-block;
+  padding: 11px 18px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.btn-primary {
+  background-color: var(--btn-primary-bg);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background-color: var(--btn-primary-hover);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border-color: var(--accent-light);
+  color: var(--accent-light);
+}
+
+.btn-secondary:hover {
+  background-color: rgba(56, 189, 248, 0.15);
+}
+
+/* Bölümler ve Kutu Modeli */
+.section-block {
+  padding: 52px 0;
+}
+
+.section-alt {
+  background-color: var(--bg-alt);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+h2 {
+  margin: 0 0 12px 0;
+  font-size: 1.75rem;
+  color: var(--text-primary);
+}
+
+h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.22rem;
+  color: var(--accent-light);
+}
+
+.section-intro {
+  margin: 0 0 26px 0;
+  color: var(--text-secondary);
+}
+
+/* Kart Satırları (Flexbox) */
+.cards-row {
+  display: flex;
+  gap: 22px;
+  align-items: stretch;
+}
+
+.feature-card {
+  flex: 1;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-light);
+  background-color: rgba(56, 189, 248, 0.12);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  margin: 0 0 16px 0;
+  color: var(--text-secondary);
+  flex-grow: 1;
+}
+
+.card-link {
+  color: var(--accent-light);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Yetenekler Listesi Paneli */
+.skills-panel {
+  margin-top: 24px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 22px 24px;
+}
+
+.skills-list {
+  margin: 8px 0 0 0;
+  padding-left: 20px;
+  color: var(--text-secondary);
+}
+
+.skills-list li {
+  margin-bottom: 6px;
+}
+
+.skills-list strong {
+  color: var(--text-primary);
+}
+
+/* Tablo Stili */
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+}
+
+.summary-table caption {
+  text-align: left;
+  margin-bottom: 10px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.summary-table th,
+.summary-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.summary-table th {
+  background-color: #080D19;
+  color: var(--accent-light);
+  font-weight: 700;
+}
+
+.summary-table td {
+  color: var(--text-secondary);
+}
+
+/* İletişim Formu */
+.contact-container {
+  max-width: 680px;
+}
+
+.contact-form {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--text-primary);
+  background-color: var(--bg-main);
+  border: 1px solid #475569;
+  border-radius: 8px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #94A3B8;
+}
+
+.btn-submit {
+  width: 100%;
+  font-size: 1rem;
+  padding: 13px;
+}
+
+/* Alt Bilgi (Footer) */
+.site-footer {
+  padding: 28px 0;
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.site-footer a {
+  color: var(--accent-light);
+  text-decoration: underline;
+}
+
+/* =========================================================
+   Duyarlı (Responsive) Tasarım - Telefon Görünümü
+   ========================================================= */
+@media (max-width: 768px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .nav-list a {
+    display: block;
+    padding: 8px 12px;
+    background-color: rgba(11, 17, 32, 0.55);
+  }
+
+  .hero-layout {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-avatar {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .cards-row {
+    flex-direction: column;
+  }
+
+  .summary-table thead {
+    display: none;
+  }
+
+  .summary-table,
+  .summary-table caption,
+  .summary-table tbody,
+  .summary-table tr,
+  .summary-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .summary-table tr {
+    margin-bottom: 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: var(--bg-surface);
+    padding: 8px 12px;
+  }
+
+  .summary-table td {
+    border-bottom: 1px solid rgba(41, 53, 72, 0.7);
+    padding: 8px 4px;
+  }
+
+  .summary-table td:last-child {
+    border-bottom: none;
+  }
+
+  .summary-table td::before {
+    content: attr(data-label) ": ";
+    font-weight: 700;
+    color: var(--accent-light);
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
